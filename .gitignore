@@ -1,0 +1,4 @@
+node_modules/
+chapters/*/dist/
+chapters/*/.slidev/
+.DS_Store

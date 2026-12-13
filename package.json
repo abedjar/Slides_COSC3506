@@ -1,0 +1,26 @@
+{
+  "name": "cosc3506-software-engineering-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ch02": "slidev chapters/ch02/slides.md",
+    "dev": "npm run ch02",
+    "build:ch02": "slidev build chapters/ch02/slides.md",
+    "export:ch02": "slidev export chapters/ch02/slides.md",
+    "ch02v2": "slidev chapters/ch02v2/slides.md",
+    "build:ch02v2": "slidev build chapters/ch02v2/slides.md",
+    "export:ch02v2": "slidev export chapters/ch02v2/slides.md",
+    "ch04": "slidev chapters/ch04v2/slides.md",
+    "build:ch04": "slidev build chapters/ch04v2/slides.md",
+    "export:ch04": "slidev export chapters/ch04v2/slides.md",
+    "ch04brief": "slidev chapters/ch04/slides.md",
+    "build:ch04brief": "slidev build chapters/ch04/slides.md",
+    "export:ch04brief": "slidev export chapters/ch04/slides.md",
+    "ch04v2": "slidev chapters/ch04v2/slides.md",
+    "build:ch04v2": "slidev build chapters/ch04v2/slides.md",
+    "export:ch04v2": "slidev export chapters/ch04v2/slides.md"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^53.2.1"
+  }
+}
